@@ -9,28 +9,32 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.34] - 2026-12-02
+## [1.0.35] - 2026-12-02
 
-What changed since 1.0.32: model health points out relations whose two ends disagree and summaries that have fallen behind; a security update to the collaboration server.
+What changed since 1.0.34: explorer rows show property values as badges, and so do element folders in VS Code.
 
-Areas: model health, templates, security
+Areas: explorer badges, VS Code extension, agents over MCP
 
 ### Added
 
-- **Contradictions.** Model health now names a relation whose two ends are in states that cannot
-  both be true — a finding closed by a phase that is done while the finding is still open, a
-  feature that resolves an issue marked done while the issue is open, a merge request merged while
-  the issue it closes is still open. The template says which states contradict, and a template
-  author can declare the same for their own relation types. It is shown on the element in the
-  properties panel, on both ends, and counted in the project brief. Nothing is refused.
-- **Summaries behind.** An element whose description summarises its children is flagged when
-  children were added or removed after the description was written or last verified. Re-reading
-  the children and updating or re-verifying the description clears it.
+- **Badges on explorer rows.** After its type, an explorer row now shows property values as
+  small badges, so a list reads at a glance: a finding shows *Open* and *Major*, an idea *Idea*
+  and *Normal*. Nothing has to be set up: each template already says which of its properties are
+  worth a badge (the same ones the canvas draws on the box). A long value is cut short; hover to
+  read all of it.
+- **Choosing the badges.** *Explorer Badges…* on a project's menu (or in the filter menu) chooses,
+  per template, up to four properties in order, or none. A subproject follows its parent unless it
+  chooses its own. The choice is the project's: everyone sees the same badges, and anyone who can
+  edit the project can change them. It travels with the project when it is published to git.
+- **Badges in VS Code.** The VS Code extension (0.20.0, bundled) shows an element folder's first
+  badge as two letters — *Op* for Open, *IP* for In Progress — and every badge in full on hover.
+- **Badges for agents.** Reading a project tree over MCP now gives each element its badges, so an
+  agent sees a board's state without reading every element in full; `update_project` sets the
+  project's choice.
 
-### Security
+## [1.0.34] - 2026-12-02
 
-- The real-time collaboration server's WebSocket library is updated (`ws` 8.23.1), fixing a
-  memory-exhaustion denial of service (CVE-2026-140009).
+Changes to model health, templates and security. Security updates.
 
 ## [1.0.32] - 2026-11-28
 
