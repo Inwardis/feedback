@@ -9,22 +9,32 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.32] - 2026-11-28
+## [1.0.34] - 2026-12-02
 
-What changed since 1.0.31: test runs and merge requests can be recorded in the model.
+What changed since 1.0.32: model health points out relations whose two ends disagree and summaries that have fallen behind; a security update to the collaboration server.
 
-Areas: the issues and git templates
+Areas: model health, templates, security
 
 ### Added
 
-- **Test runs.** The issues template has a *Test Run* type — branch, commit, result (passed,
-  failed, flaky, cancelled), test and failure counts, duration, the pipeline link and the report
-  attached — and a *Verifies* line to the feature, issue, rule or decision it tested, in the same
-  project or another. Filter the runs on *result is failed* and the explorer is a board of red runs.
-- **Merge requests.** The git template has a *Merge Request* type — its ref, state (open, merged,
-  closed, draft), branches, author, merge date and link — with *Implements* and *Closes* lines to
-  the work it does and the issues it resolves, also across projects, and *Points To* the commit it
-  merged as. Nothing reads your forge: whoever merges sets the state and resolves what it closes.
+- **Contradictions.** Model health now names a relation whose two ends are in states that cannot
+  both be true — a finding closed by a phase that is done while the finding is still open, a
+  feature that resolves an issue marked done while the issue is open, a merge request merged while
+  the issue it closes is still open. The template says which states contradict, and a template
+  author can declare the same for their own relation types. It is shown on the element in the
+  properties panel, on both ends, and counted in the project brief. Nothing is refused.
+- **Summaries behind.** An element whose description summarises its children is flagged when
+  children were added or removed after the description was written or last verified. Re-reading
+  the children and updating or re-verifying the description clears it.
+
+### Security
+
+- The real-time collaboration server's WebSocket library is updated (`ws` 8.23.1), fixing a
+  memory-exhaustion denial of service (CVE-2026-140009).
+
+## [1.0.32] - 2026-11-28
+
+Changes to the issues and git templates.
 
 ## [1.0.31] - 2026-11-28
 
