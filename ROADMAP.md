@@ -61,7 +61,8 @@ Direction, not commitments — your feedback moves these up or down:
 
 - **For agent factories** — every change names *why* it was made; talk to your agents in the
   project's activity thread; rules the model can check; and a resident steward agent that reads
-  the model nightly and comments, never edits.
+  the model nightly and comments, never edits; who is working where, claims before work, and a
+  morning digest per person.
 - **Guided specification modelling** — domain packs that know what a complete specification
   contains, and an agent that interviews you to fill the gaps before the technical modelling starts.
 - **Deeper XMI import** — more diagram types and dialect coverage.
