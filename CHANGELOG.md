@@ -9,28 +9,36 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.35] - 2026-12-02
+## [1.0.36] - 2026-12-10
 
-What changed since 1.0.34: explorer rows show property values as badges, and so do element folders in VS Code.
+What changed since 1.0.35: a workspace project can be restricted to its teams and the people it is shared with.
 
-Areas: explorer badges, VS Code extension, agents over MCP
+Areas: sharing and access, agents over MCP
 
 ### Added
 
-- **Badges on explorer rows.** After its type, an explorer row now shows property values as
-  small badges, so a list reads at a glance: a finding shows *Open* and *Major*, an idea *Idea*
-  and *Normal*. Nothing has to be set up: each template already says which of its properties are
-  worth a badge (the same ones the canvas draws on the box). A long value is cut short; hover to
-  read all of it.
-- **Choosing the badges.** *Explorer Badges…* on a project's menu (or in the filter menu) chooses,
-  per template, up to four properties in order, or none. A subproject follows its parent unless it
-  chooses its own. The choice is the project's: everyone sees the same badges, and anyone who can
-  edit the project can change them. It travels with the project when it is published to git.
-- **Badges in VS Code.** The VS Code extension (0.20.0, bundled) shows an element folder's first
-  badge as two letters — *Op* for Open, *IP* for In Progress — and every badge in full on hover.
-- **Badges for agents.** Reading a project tree over MCP now gives each element its badges, so an
-  agent sees a board's state without reading every element in full; `update_project` sets the
-  project's choice.
+- **Restricted projects.** A top-level workspace project can now be closed to the rest of the
+  workspace: *Share… › Workspace access › Only the teams and people below, and the workspace
+  admins*. Its teams, the people it is shared with, its owner and the workspace admins keep it;
+  every other member and viewer stops seeing it — in the explorer, in search and by a direct link.
+  Its subprojects follow it. So one workspace can hold work for several clients, each seen only by
+  its own team.
+- **Who loses access, before it happens.** Restricting a project first asks for confirmation and
+  names everyone who will lose access, so nobody is locked out by surprise. Give the teams their
+  access first, then restrict.
+- **A red *restricted* badge** marks a restricted project in the explorer.
+- **For agents.** `update_project` takes `restricted`, and project reads carry it; an agent sees a
+  restricted project only through the same team or share a person would need.
+
+### Notes
+
+- Only the project's owner or a workspace admin can restrict a project or open it again.
+- A subproject cannot be restricted on its own; it follows its top-level project. A restricted
+  project cannot be moved under another project until the restriction is lifted.
+
+## [1.0.35] - 2026-12-02
+
+Changes to explorer badges, VS Code extension and agents over MCP.
 
 ## [1.0.34] - 2026-12-02
 
