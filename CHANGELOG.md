@@ -9,32 +9,29 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
+## [1.0.37] - 2026-12-10
+
+What changed since 1.0.36: comments and review open as the upper half of the canvas column.
+
+Areas: comments and review
+
+### Changed
+
+- **Comments and review beside the canvas, not in the side panel.** The toolbar's **Review** button
+  now opens the comments pane as the upper half of the canvas column, so a long thread reads wide.
+  It holds the open threads (following your selection, as before) and the selected element's thread
+  side by side; on a narrow window they become two tabs.
+- **Always two halves.** Comments above the canvas, the canvas above the notes, or comments above the
+  notes: the column is split in two, never three. With comments and notes both open the canvas steps
+  aside, and comes back exactly as it was when you close one of them. Drag the line between the
+  halves to share the column differently.
+- **One place for a thread.** While the pane is open, an element's comments are there, and the
+  properties panel says so. Close the pane and they are back under the element's attachments.
+- The pane remembers whether it was open and where you left the line between the halves.
+
 ## [1.0.36] - 2026-12-10
 
-What changed since 1.0.35: a workspace project can be restricted to its teams and the people it is shared with.
-
-Areas: sharing and access, agents over MCP
-
-### Added
-
-- **Restricted projects.** A top-level workspace project can now be closed to the rest of the
-  workspace: *Share… › Workspace access › Only the teams and people below, and the workspace
-  admins*. Its teams, the people it is shared with, its owner and the workspace admins keep it;
-  every other member and viewer stops seeing it — in the explorer, in search and by a direct link.
-  Its subprojects follow it. So one workspace can hold work for several clients, each seen only by
-  its own team.
-- **Who loses access, before it happens.** Restricting a project first asks for confirmation and
-  names everyone who will lose access, so nobody is locked out by surprise. Give the teams their
-  access first, then restrict.
-- **A red *restricted* badge** marks a restricted project in the explorer.
-- **For agents.** `update_project` takes `restricted`, and project reads carry it; an agent sees a
-  restricted project only through the same team or share a person would need.
-
-### Notes
-
-- Only the project's owner or a workspace admin can restrict a project or open it again.
-- A subproject cannot be restricted on its own; it follows its top-level project. A restricted
-  project cannot be moved under another project until the restriction is lifted.
+Changes to sharing and access and agents over MCP.
 
 ## [1.0.35] - 2026-12-02
 
