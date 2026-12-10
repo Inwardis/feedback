@@ -9,25 +9,27 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
+## [1.0.38] - 2026-12-10
+
+What changed since 1.0.37: agents learn to keep lessons, and an agent's scripts are counted as the agent's own work.
+
+Areas: agents over MCP, Claude Code hooks
+
+### Added
+
+- **Lessons in the agent primer.** The guide an agent reads on how to keep a project's knowledge
+  (`learn`, topic *project-knowledge*, and *Help › Keeping a Project's Knowledge*) now covers
+  lessons: short "if this happens, do that" notes, titled by the symptom so the next agent finds them
+  when it sees the same thing, replaced by a newer lesson rather than deleted, and turned into a
+  project rule when every writer must follow them.
+- **An agent's scripts write as the agent.** The Claude Code session-start hook now passes the
+  session's agent id to the scripts the agent runs, so changes a script makes to the model are
+  summarised together with the agent's own and the activity trail names the same agent. The hook's
+  README shows how a script picks the id up.
+
 ## [1.0.37] - 2026-12-10
 
-What changed since 1.0.36: comments and review open as the upper half of the canvas column.
-
-Areas: comments and review
-
-### Changed
-
-- **Comments and review beside the canvas, not in the side panel.** The toolbar's **Review** button
-  now opens the comments pane as the upper half of the canvas column, so a long thread reads wide.
-  It holds the open threads (following your selection, as before) and the selected element's thread
-  side by side; on a narrow window they become two tabs.
-- **Always two halves.** Comments above the canvas, the canvas above the notes, or comments above the
-  notes: the column is split in two, never three. With comments and notes both open the canvas steps
-  aside, and comes back exactly as it was when you close one of them. Drag the line between the
-  halves to share the column differently.
-- **One place for a thread.** While the pane is open, an element's comments are there, and the
-  properties panel says so. Close the pane and they are back under the element's attachments.
-- The pane remembers whether it was open and where you left the line between the halves.
+Changes to comments and review.
 
 ## [1.0.36] - 2026-12-10
 
