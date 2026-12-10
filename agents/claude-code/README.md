@@ -115,6 +115,22 @@ It keeps the time it last heard from the server in `~/.local/state/inwardis/`. V
 `INWARDIS_SESSION_TIMEOUT` (3), `INWARDIS_AGENT_CONTEXT` (`0` leaves the agent id out), and
 `INWARDIS_MCP_URL` / `INWARDIS_API_KEY` as above.
 
+**Your scripts write as the session too.** An agent often runs scripts that call Inwardis themselves —
+a claim script, a release step, a report. They use the same key, but they cannot know the agent id, so
+their changes would not count as the session's. The hook therefore also writes two lines to Claude
+Code's session environment (`CLAUDE_ENV_FILE`), which every later shell command of the session reads:
+`INWARDIS_AGENT_ID` (the session's id) and `INWARDIS_AGENT_ROLE` (`master`). A script that calls
+Inwardis should send them when they are set, and say what it is otherwise:
+
+```bash
+agent='{"id":"my-script","role":"script"}'
+[ -n "$INWARDIS_AGENT_ID" ] && agent="{\"id\":\"$INWARDIS_AGENT_ID\",\"role\":\"${INWARDIS_AGENT_ROLE:-master}\"}"
+# … then add  "agent": $agent  to the arguments of each tools/call
+```
+
+Send the session's role, not `script`: Inwardis keeps each agent's latest declaration, and a different
+role on the same id would rename the session's agent in the activity trail.
+
 ---
 
 *These files are mirrored from the product repository, where the test suite runs them on every
