@@ -9,23 +9,30 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.38] - 2026-12-10
+## [1.0.39] - 2026-12-11
 
-What changed since 1.0.37: agents learn to keep lessons, and an agent's scripts are counted as the agent's own work.
+What changed since 1.0.38: a view can hide its outgoing cross-project references.
 
-Areas: agents over MCP, Claude Code hooks
+Areas: views, cross-project references, agents over MCP
 
 ### Added
 
-- **Lessons in the agent primer.** The guide an agent reads on how to keep a project's knowledge
-  (`learn`, topic *project-knowledge*, and *Help › Keeping a Project's Knowledge*) now covers
-  lessons: short "if this happens, do that" notes, titled by the symptom so the next agent finds them
-  when it sees the same thing, replaced by a newer lesson rather than deleted, and turned into a
-  project rule when every writer must follow them.
-- **An agent's scripts write as the agent.** The Claude Code session-start hook now passes the
-  session's agent id to the scripts the agent runs, so changes a script makes to the model are
-  summarised together with the agent's own and the activity trail names the same agent. The hook's
-  README shows how a script picks the id up.
+- **Hide outgoing references on a view.** Right-click a view tab and untick *Outgoing references*
+  to take this project's references into other projects off that view: their dashed boxes, their
+  lines and their link count go, on the canvas, in exports and in server-rendered pictures alike.
+  It sits beside *Incoming references*, and the two switches are separate. The references stay in
+  the model and on every other view. While a switch is off, the view tab's tooltip says so.
+- **Agents are told what a view leaves out.** `create_view` and `update_view` accept
+  `showOutgoingGhosts`, and `render_view` reports under `declined` how many references the view's
+  settings keep off the picture, so an agent never reads a decluttered figure as the whole model.
+
+### Fixed
+
+- The link count on an element no longer counts a reference that has been hidden on that view.
+
+## [1.0.38] - 2026-12-10
+
+Changes to agents over MCP and Claude Code hooks.
 
 ## [1.0.37] - 2026-12-10
 
