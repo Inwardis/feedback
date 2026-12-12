@@ -9,26 +9,30 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.39] - 2026-12-11
+## [1.0.40] - 2026-12-12
 
-What changed since 1.0.38: a view can hide its outgoing cross-project references.
+What changed since 1.0.39: from a change in the Activity pane to the version comparison that shows it.
 
-Areas: views, cross-project references, agents over MCP
+Areas: activity, version history
 
 ### Added
 
-- **Hide outgoing references on a view.** Right-click a view tab and untick *Outgoing references*
-  to take this project's references into other projects off that view: their dashed boxes, their
-  lines and their link count go, on the canvas, in exports and in server-rendered pictures alike.
-  It sits beside *Incoming references*, and the two switches are separate. The references stay in
-  the model and on every other view. While a switch is off, the view tab's tooltip says so.
-- **Agents are told what a view leaves out.** `create_view` and `update_view` accept
-  `showOutgoingGhosts`, and `render_view` reports under `declined` how many references the view's
-  settings keep off the picture, so an agent never reads a decluttered figure as the whole model.
+- **See what a change changed.** A line in the Activity pane about a change to an element now has a
+  small **±** button. It opens the version comparison at the version that holds that change, with
+  the element's entries marked and scrolled to: each changed property old beside new, and a changed
+  note line by line. It works the same for your own changes and everyone else's. An agent's changes
+  become one version once it has been quiet for about a minute, so a change made moments ago says it
+  is not in a version yet. Agents reading the activity over MCP get the version of a save's changes
+  too.
 
 ### Fixed
 
-- The link count on an element no longer counts a reference that has been hidden on that view.
+- **Locate on canvas works again in the version comparison.** The button beside a changed element
+  did nothing for elements changed in recent versions; it now pans the canvas to the element.
+
+## [1.0.39] - 2026-12-11
+
+Changes to views, cross-project references and agents over MCP.
 
 ## [1.0.38] - 2026-12-10
 
