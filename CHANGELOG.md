@@ -9,26 +9,40 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.40] - 2026-12-12
+## [1.0.42] - 2026-12-14
 
-What changed since 1.0.39: from a change in the Activity pane to the version comparison that shows it.
+What changed since 1.0.40: a project can have managers, one person at a time or a whole team.
 
-Areas: activity, version history
+Areas: sharing, access
 
 ### Added
 
-- **See what a change changed.** A line in the Activity pane about a change to an element now has a
-  small **±** button. It opens the version comparison at the version that holds that change, with
-  the element's entries marked and scrolled to: each changed property old beside new, and a changed
-  note line by line. It works the same for your own changes and everyone else's. An agent's changes
-  become one version once it has been quiet for about a minute, so a change made moments ago says it
-  is not in a version yet. Agents reading the activity over MCP get the version of a save's changes
-  too.
+- **Project managers.** The owner of a project, or a workspace admin, can now share it with one
+  person as **Manager**. A manager can add, rename and move subprojects, share the project as viewer
+  or editor, and give teams access, on that project and everything beneath it, without becoming a
+  workspace admin. So someone whose team edits a restricted project can add the subprojects it needs
+  and still sees no other restricted project. Deleting the project, making someone else a manager,
+  restricting the project or opening it again, moving it between the workspace and private, and
+  public links stay with the owner and the workspace admins. The Explorer shows **manager** on the
+  project, and Effective Access lists the person as manage.
+- **A whole team can manage.** On the Share dialog's Teams tab, the owner or an admin can now give a
+  team **Manage** as well as View or Edit. Everyone in the team, and anyone added to it later, then
+  has a manager's reach on the project, with the same limits. Only the owner or an admin can give a
+  team Manage, change it or remove it. Hovering over the Explorer's team badge shows the level.
 
 ### Fixed
 
-- **Locate on canvas works again in the version comparison.** The button beside a changed element
-  did nothing for elements changed in recent versions; it now pans the canvas to the element.
+- **The project menu offers only what you can do.** New Subproject and Move to… used to appear for
+  anyone who could edit the project and then failed. They now appear only for people who can manage
+  it.
+
+## [1.0.41] - 2026-12-14
+
+Changes to sharing and access.
+
+## [1.0.40] - 2026-12-12
+
+Changes to activity and version history.
 
 ## [1.0.39] - 2026-12-11
 
