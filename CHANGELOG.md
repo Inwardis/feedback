@@ -9,17 +9,28 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
+## [1.0.44] - 2026-12-14
+
+What changed since 1.0.43: a brighter look, and dark mode.
+
+Areas: appearance
+
+### Added
+
+- **Dark mode.** Appearance in your account menu (your name at the right of the toolbar) switches
+  between **Light**, **Dark** and **System**, which follows your computer's setting and changes with
+  it. In dark mode the toolbar, explorer, panels, dialogs and admin pages turn dark. Your diagrams
+  keep their own colours, and exports, public links and server-rendered pictures never change with
+  a viewer's theme. The canvas behind the drawing stays light unless you also tick **Dark canvas**.
+
+### Changed
+
+- **A whiter, calmer look.** The canvas and panels are white, borders are lighter, and the toolbar
+  is white instead of near-black.
+
 ## [1.0.43] - 2026-12-14
 
-What changed since 1.0.42: corrections to the help about team access.
-
-Areas: help
-
-### Fixed
-
-- **The help describes team Manage correctly.** The Sharing & Access page and the guide for agents
-  said a team could only view or edit, so adding a subproject needed a manager share. Since 1.0.42 a
-  team granted **Manage** on a project can add subprojects too, and the help now says so.
+Changes to help.
 
 ## [1.0.42] - 2026-12-14
 
