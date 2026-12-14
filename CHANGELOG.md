@@ -9,32 +9,21 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.42] - 2026-12-14
+## [1.0.43] - 2026-12-14
 
-What changed since 1.0.40: a project can have managers, one person at a time or a whole team.
+What changed since 1.0.42: corrections to the help about team access.
 
-Areas: sharing, access
-
-### Added
-
-- **Project managers.** The owner of a project, or a workspace admin, can now share it with one
-  person as **Manager**. A manager can add, rename and move subprojects, share the project as viewer
-  or editor, and give teams access, on that project and everything beneath it, without becoming a
-  workspace admin. So someone whose team edits a restricted project can add the subprojects it needs
-  and still sees no other restricted project. Deleting the project, making someone else a manager,
-  restricting the project or opening it again, moving it between the workspace and private, and
-  public links stay with the owner and the workspace admins. The Explorer shows **manager** on the
-  project, and Effective Access lists the person as manage.
-- **A whole team can manage.** On the Share dialog's Teams tab, the owner or an admin can now give a
-  team **Manage** as well as View or Edit. Everyone in the team, and anyone added to it later, then
-  has a manager's reach on the project, with the same limits. Only the owner or an admin can give a
-  team Manage, change it or remove it. Hovering over the Explorer's team badge shows the level.
+Areas: help
 
 ### Fixed
 
-- **The project menu offers only what you can do.** New Subproject and Move to… used to appear for
-  anyone who could edit the project and then failed. They now appear only for people who can manage
-  it.
+- **The help describes team Manage correctly.** The Sharing & Access page and the guide for agents
+  said a team could only view or edit, so adding a subproject needed a manager share. Since 1.0.42 a
+  team granted **Manage** on a project can add subprojects too, and the help now says so.
+
+## [1.0.42] - 2026-12-14
+
+Changes to sharing and access.
 
 ## [1.0.41] - 2026-12-14
 
