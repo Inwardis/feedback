@@ -9,24 +9,37 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.44] - 2026-12-14
+## [1.0.46] - 2026-12-15
 
-What changed since 1.0.43: a brighter look, and dark mode.
+What changed since 1.0.45: Jira sync keeps linked tickets up to date and keeps your own notes.
 
-Areas: appearance
+Areas: Jira, agents
 
 ### Added
 
-- **Dark mode.** Appearance in your account menu (your name at the right of the toolbar) switches
-  between **Light**, **Dark** and **System**, which follows your computer's setting and changes with
-  it. In dark mode the toolbar, explorer, panels, dialogs and admin pages turn dark. Your diagrams
-  keep their own colours, and exports, public links and server-rendered pictures never change with
-  a viewer's theme. The canvas behind the drawing stays light unless you also tick **Dark canvas**.
+- **Linked tickets stay up to date.** A Jira connection now refreshes every element in the project
+  and its subprojects whose *Ticket* link points to that Jira site, by its key, where the element
+  is. Pasting a ticket's URL into an element is enough; no query is needed. The project key or JQL
+  is now optional and only adds new tickets. A ticket Jira no longer returns is tagged
+  `jira-not-in-source`, never deleted.
+- **Your notes are kept.** By default Jira's description lives in a *From Jira* section of the
+  notes, updated on every sync, and the text you wrote above it is never touched. The description
+  can still replace the notes, or be written only once, if you prefer.
+- **Description changes as comments.** Optionally, each change to a ticket's description in Jira is
+  posted as a comment, so you see how it evolved.
 
-### Changed
+### Fixed
 
-- **A whiter, calmer look.** The canvas and panels are white, borders are lighter, and the toolbar
-  is white instead of near-black.
+- **Agents can set an element's tags.** Creating or updating an element over the agent tools now
+  accepts tags, and an agent is no longer told to put them where they are refused.
+
+## [1.0.45] - 2026-12-14
+
+Changes to Jira and import.
+
+## [1.0.44] - 2026-12-14
+
+Changes to appearance.
 
 ## [1.0.43] - 2026-12-14
 
