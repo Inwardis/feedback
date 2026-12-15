@@ -2,11 +2,17 @@
 
 Welcome to the public home for **Inwardis** planning and community feedback.
 
-**[Inwardis](https://inwardis.com)** is a model-based knowledge base for software systems: a
-hierarchical model that people browse layer by layer and AI agents read and write over
-[MCP](https://inwardis.com/mcp.html). Elements contain sub-elements, so you model a system once and
-drill down through it at every level of abstraction, with C4, UML, database and BPMN views of the same
-model. It runs on your own infrastructure via Docker; your data stays there.
+**[Inwardis](https://inwardis.com)** is the backbone your agent factory runs on. When AI agents
+build your software, Inwardis holds the work, the rules and the record: who changed what, why, and
+what is still open. Agents read and write it over [MCP](https://inwardis.com/mcp.html), each change
+attributed to the agent that made it and versioned in git; people work in the same model in the
+browser and in VS Code. Your agents keep running where they run: Inwardis does not start or schedule
+them, it is what they share. See [the agent factory](https://inwardis.com/factory.html).
+
+Underneath is a hierarchical model: elements contain sub-elements, so an agent reads the overview and
+descends only where its task is, and the same model is a full modelling tool with C4, UML, database
+and BPMN views ([for architects](https://inwardis.com/architects.html)). It runs on your own
+infrastructure via Docker; your data stays there.
 
 > **This repo has no product source code.** Inwardis is developed privately. This repository
 > exists so the roadmap is visible and anyone can report bugs or request features in the open.
