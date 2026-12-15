@@ -1,6 +1,7 @@
 # Inwardis Roadmap
 
-Inwardis is a model-based knowledge base for your systems, built on one idea: **everything is a
+Inwardis is the backbone your agent factory runs on: the one model AI agents and people keep the
+system, the work and the rules in. It is built on one idea: **everything is a
 hierarchy** — elements contain sub-elements, so you model a system once and drill down through it
 at every level of detail. Diagrams, documentation and exports are projections of that model,
 generated rather than maintained by hand.
