@@ -9,23 +9,34 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.48] - 2026-12-17
+## [1.0.49] - 2026-12-17
 
-What changed since 1.0.47: Import and Export are a dialog of icons.
+What changed since 1.0.48: arrange the screen your way, with a reading layout and a board of work items.
 
-Areas: import, export
+Areas: screen layouts, board
+
+### Added
+
+- **Arrange the screen your way.** A switcher at the left of the toolbar chooses what holds the
+  centre: the **Canvas**, as before; **Reading**, where the selected element's notes fill the
+  centre with its comments on top and the activity thread underneath; or the **Board**. Open the
+  canvas when you need the picture. Ctrl+Shift+1, 2 and 3 switch between them, and each project
+  remembers your choice.
+- **A board of work items.** The board lists the project's elements as rows, with the properties
+  its explorer badges show as columns (a status, a priority, an owner). Narrow it with a saved
+  filter, group the rows under their parent, and click a column heading to sort. A status sorts in
+  the order the template lists it. Clicking a row opens the element in the properties panel.
+- When two areas share the centre, the arrows on the line between them expand either one to the
+  whole height, and *Show both halves* gives the other its half back.
 
 ### Changed
 
-- **Import and Export are a dialog of icons.** *Import…* in the toolbar shows every format at once,
-  grouped: Inwardis files, diagrams from other tools (draw.io, Mermaid, Structurizr, Sparx EA),
-  data and documents (CSV, JSON, a folder of Markdown notes, and the imports your project's
-  templates add, such as *Import OpenAPI* and *Import SQL*), and Jira. Each tile opens straight
-  into its own step; there is no format list to pick from first.
-- *Export…* groups pictures (SVG, PNG), model files (ITL, JSON, YAML, Markdown, Mermaid), the
-  documentation archive and the embed link the same way.
-- Both dialogs work from the keyboard: the arrow keys move between tiles, Enter picks one and Esc
-  closes the dialog.
+- While the canvas is out of sight, including in the expanded notes editor, it takes no keyboard
+  shortcuts: Delete after clicking somewhere else no longer deletes the canvas selection.
+
+## [1.0.48] - 2026-12-17
+
+Changes to import and export.
 
 ## [1.0.47] - 2026-12-17
 
