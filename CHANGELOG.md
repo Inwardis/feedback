@@ -19,8 +19,8 @@ Areas: toolbar, admin
 
 - **Template imports and tools live in menus.** A project whose templates offer their own actions
   no longer gets one toolbar button per action. Imports such as *Import OpenAPI* and *Import SQL*
-  are now in the **Import** menu, under *From this project's templates*, and the other actions
-  (such as *Reverse Engineer*) are in one **Tools** menu.
+  are now in the **Import** menu, under *From this project's templates*. An action a custom
+  template declares that is not an import goes into one **Tools** menu.
 
 ### Fixed
 
