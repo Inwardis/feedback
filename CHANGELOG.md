@@ -9,26 +9,27 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.47] - 2026-12-17
+## [1.0.48] - 2026-12-17
 
-What changed since 1.0.46: a tidier toolbar for template imports and tools, and a readable admin menu.
+What changed since 1.0.47: Import and Export are a dialog of icons.
 
-Areas: toolbar, admin
+Areas: import, export
 
 ### Changed
 
-- **Template imports and tools live in menus.** A project whose templates offer their own actions
-  no longer gets one toolbar button per action. Imports such as *Import OpenAPI* and *Import SQL*
-  are now in the **Import** menu, under *From this project's templates*. An action a custom
-  template declares that is not an import goes into one **Tools** menu.
+- **Import and Export are a dialog of icons.** *Import…* in the toolbar shows every format at once,
+  grouped: Inwardis files, diagrams from other tools (draw.io, Mermaid, Structurizr, Sparx EA),
+  data and documents (CSV, JSON, a folder of Markdown notes, and the imports your project's
+  templates add, such as *Import OpenAPI* and *Import SQL*), and Jira. Each tile opens straight
+  into its own step; there is no format list to pick from first.
+- *Export…* groups pictures (SVG, PNG), model files (ITL, JSON, YAML, Markdown, Mermaid), the
+  documentation archive and the embed link the same way.
+- Both dialogs work from the keyboard: the arrow keys move between tiles, Enter picks one and Esc
+  closes the dialog.
 
-### Fixed
+## [1.0.47] - 2026-12-17
 
-- **The admin menu stays readable on hover.** In the light theme, the admin panel's side menu no
-  longer turns a link's text white when the pointer is over it. *Help & Manual* and *Back to App*
-  at the bottom used to disappear completely.
-- **Agents are told the right permission for changing a project.** The agent tool for changing a
-  project now says it needs the *govern* permission, which is what the server checks.
+Changes to toolbar and admin.
 
 ## [1.0.46] - 2026-12-15
 
