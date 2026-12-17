@@ -9,29 +9,30 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.46] - 2026-12-15
+## [1.0.47] - 2026-12-17
 
-What changed since 1.0.45: Jira sync keeps linked tickets up to date and keeps your own notes.
+What changed since 1.0.46: a tidier toolbar for template imports and tools, and a readable admin menu.
 
-Areas: Jira, agents
+Areas: toolbar, admin
 
-### Added
+### Changed
 
-- **Linked tickets stay up to date.** A Jira connection now refreshes every element in the project
-  and its subprojects whose *Ticket* link points to that Jira site, by its key, where the element
-  is. Pasting a ticket's URL into an element is enough; no query is needed. The project key or JQL
-  is now optional and only adds new tickets. A ticket Jira no longer returns is tagged
-  `jira-not-in-source`, never deleted.
-- **Your notes are kept.** By default Jira's description lives in a *From Jira* section of the
-  notes, updated on every sync, and the text you wrote above it is never touched. The description
-  can still replace the notes, or be written only once, if you prefer.
-- **Description changes as comments.** Optionally, each change to a ticket's description in Jira is
-  posted as a comment, so you see how it evolved.
+- **Template imports and tools live in menus.** A project whose templates offer their own actions
+  no longer gets one toolbar button per action. Imports such as *Import OpenAPI* and *Import SQL*
+  are now in the **Import** menu, under *From this project's templates*, and the other actions
+  (such as *Reverse Engineer*) are in one **Tools** menu.
 
 ### Fixed
 
-- **Agents can set an element's tags.** Creating or updating an element over the agent tools now
-  accepts tags, and an agent is no longer told to put them where they are refused.
+- **The admin menu stays readable on hover.** In the light theme, the admin panel's side menu no
+  longer turns a link's text white when the pointer is over it. *Help & Manual* and *Back to App*
+  at the bottom used to disappear completely.
+- **Agents are told the right permission for changing a project.** The agent tool for changing a
+  project now says it needs the *govern* permission, which is what the server checks.
+
+## [1.0.46] - 2026-12-15
+
+Changes to Jira and agents.
 
 ## [1.0.45] - 2026-12-14
 
