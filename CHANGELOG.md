@@ -9,30 +9,49 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.49] - 2026-12-17
+## [1.0.54] - 2026-12-19
 
-What changed since 1.0.48: arrange the screen your way, with a reading layout and a board of work items.
+What changed since 1.0.53: a tidier toolbar, notices that no longer take a row, and Quick links by
+their name again.
 
-Areas: screen layouts, board
-
-### Added
-
-- **Arrange the screen your way.** A switcher at the left of the toolbar chooses what holds the
-  centre: the **Canvas**, as before; **Reading**, where the selected element's notes fill the
-  centre with its comments on top and the activity thread underneath; or the **Board**. Open the
-  canvas when you need the picture. Ctrl+Shift+1, 2 and 3 switch between them, and each project
-  remembers your choice.
-- **A board of work items.** The board lists the project's elements as rows, with the properties
-  its explorer badges show as columns (a status, a priority, an owner). Narrow it with a saved
-  filter, group the rows under their parent, and click a column heading to sort. A status sorts in
-  the order the template lists it. Clicking a row opens the element in the properties panel.
-- When two areas share the centre, the arrows on the line between them expand either one to the
-  whole height, and *Show both halves* gives the other its half back.
+Areas: toolbar, notices, navigation
 
 ### Changed
 
-- While the canvas is out of sight, including in the expanded notes editor, it takes no keyboard
-  shortcuts: Delete after clicking somewhere else no longer deletes the canvas selection.
+- **The toolbar is in one order.** Import, Export, Tools and Connections come first, then Review and
+  History, then versioning with **Save** last, and Help, notifications and your account at the far
+  edge. Buttons have an icon beside their word; on a narrow window the icons stay and Save keeps its
+  word.
+- **Notices are a button in the toolbar.** The project's notices no longer take a row under the
+  toolbar: a flag button shows how many there are, in the colour of the most serious kind, with a
+  red dot when one is new to you. Click it to read them.
+- **The licence badge** shows in the toolbar only while it needs your attention, and always in your
+  account menu.
+- **Quick links** is the name again for the elements you star, in the menu, the star and the help.
+
+### Fixed
+
+- The explorer's health hint showed stray text instead of a dot.
+
+## [1.0.53] - 2026-12-19
+
+Changes to navigation.
+
+## [1.0.52] - 2026-12-18
+
+Changes to activity and navigation.
+
+## [1.0.51] - 2026-12-18
+
+Changes to appearance and navigation.
+
+## [1.0.50] - 2026-12-18
+
+Changes to screen layouts.
+
+## [1.0.49] - 2026-12-17
+
+Changes to screen layouts and board.
 
 ## [1.0.48] - 2026-12-17
 
