@@ -9,29 +9,40 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.54] - 2026-12-19
+## [1.0.57] - 2026-12-22
 
-What changed since 1.0.53: a tidier toolbar, notices that no longer take a row, and Quick links by
-their name again.
+What changed since 1.0.55: Show in Explorer opens the element's project, the change comparison can
+place an element that no view draws, and Activity has a button in the toolbar.
 
-Areas: toolbar, notices, navigation
+Areas: navigation, activity, versioning
 
 ### Changed
 
-- **The toolbar is in one order.** Import, Export, Tools and Connections come first, then Review and
-  History, then versioning with **Save** last, and Help, notifications and your account at the far
-  edge. Buttons have an icon beside their word; on a narrow window the icons stay and Save keeps its
-  word.
-- **Notices are a button in the toolbar.** The project's notices no longer take a row under the
-  toolbar: a flag button shows how many there are, in the colour of the most serious kind, with a
-  red dot when one is new to you. Click it to read them.
-- **The licence badge** shows in the toolbar only while it needs your attention, and always in your
-  account menu.
-- **Quick links** is the name again for the elements you star, in the menu, the star and the help.
+- **Show in Explorer opens the element's project.** When the element is in another project, that
+  project is opened (you are asked first if you have unsaved changes) and the element is selected in
+  the tree, so you can work with it straight away.
+- **Activity in the toolbar.** An *Activity* button next to Canvas · Reading · Board opens and closes
+  the activity thread under the canvas; the arrow in the middle still does the same. Opening it makes
+  room when the canvas or the notes fill the column.
+- **A project's activity includes its subprojects** when the thread opens; untick *Include
+  subprojects* to read the project alone.
 
 ### Fixed
 
-- The explorer's health hint showed stray text instead of a dot.
+- In the change comparison, an element that no view draws is offered **Place on canvas** instead of
+  *Locate on canvas*, which no longer creates a view on its own.
+
+### Security
+
+- The embedded web server (Apache Tomcat) is updated to 11.0.30, which fixes CVE-2026-118028.
+
+## [1.0.55] - 2026-12-21
+
+Changes to navigation, quick links, permissions and model health.
+
+## [1.0.54] - 2026-12-19
+
+Changes to toolbar, notices and navigation.
 
 ## [1.0.53] - 2026-12-19
 
