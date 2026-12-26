@@ -9,32 +9,46 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.57] - 2026-12-22
+## [1.0.61] - 2026-12-26
 
-What changed since 1.0.55: Show in Explorer opens the element's project, the change comparison can
-place an element that no view draws, and Activity has a button in the toolbar.
+What changed since 1.0.60: an agent factory kit sets up the register that several agents work from, and
+two agents can no longer claim the same item.
 
-Areas: navigation, activity, versioning
+Areas: agents, templates
 
-### Changed
+### Added
 
-- **Show in Explorer opens the element's project.** When the element is in another project, that
-  project is opened (you are asked first if you have unsaved changes) and the element is selected in
-  the tree, so you can work with it straight away.
-- **Activity in the toolbar.** An *Activity* button next to Canvas · Reading · Board opens and closes
-  the activity thread under the canvas; the arrow in the middle still does the same. Opening it makes
-  room when the canvas or the notes fill the column.
-- **A project's activity includes its subprojects** when the thread opens; untick *Include
-  subprojects* to read the project alone.
+- **Agent factory kit.** *Create Project → Agent factory kit* (or one call from an agent) sets up the
+  register several agents work from: *Work*, *Test runs*, *Lessons*, *Findings* and *Decisions & rules*,
+  each with a board and its writing rules.
+- **Work items and test runs in the Issues template.** A work item has an owner, a claim, a status and a
+  budget; a test run holds the evidence for it.
+- **Help page *Running an Agent Factory*.** Who does what, how an item is claimed, how a result is
+  recorded, and what factories learn the hard way. Agents read the same page with `learn`.
 
 ### Fixed
 
-- In the change comparison, an element that no view draws is offered **Place on canvas** instead of
-  *Locate on canvas*, which no longer creates a view on its own.
+- **Only one agent gets a claim.** When two agents wrote to the same element at the same moment, each
+  saying which version it had read, both could succeed. Now one succeeds and the other is told that
+  the element has changed.
+- **Looking up a deleted element works again.** An agent that asked for the element behind an old id
+  got an error when the element had been deleted; it is now told that it was deleted.
 
-### Security
+## [1.0.60] - 2026-12-23
 
-- The embedded web server (Apache Tomcat) is updated to 11.0.30, which fixes CVE-2026-118028.
+Changes to code references and security.
+
+## [1.0.59] - 2026-12-23
+
+Changes to code references. Security updates.
+
+## [1.0.58] - 2026-12-22
+
+Changes to navigation and toolbar.
+
+## [1.0.57] - 2026-12-22
+
+Changes to navigation, activity and versioning. Security updates.
 
 ## [1.0.55] - 2026-12-21
 
