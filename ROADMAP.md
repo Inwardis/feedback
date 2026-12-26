@@ -43,6 +43,10 @@ The core product - people and agents share all of it:
   layer by layer, follow incoming and outgoing relations, search names, types and notes across
   the workspace, create and correct elements, relations and views, lay out, render, import and
   export. Scoped, revocable API keys; every call rate-limited and audited.
+- **Agent factory kit** — one click sets up the register several agents work from: work items with
+  a claim, a status and a budget, test runs with their evidence, and lessons. The scripts and
+  agent definitions that go with it are in the open
+  [starter kit](https://github.com/Inwardis/agent-factory-starter).
 - **Model health** — a report that names the gaps a reader would trip over: unsummarised
   branches, unconnected elements, dangling references. It measures, it never blocks a write.
 - **Readable outside the product** — a browsable Markdown documentation export, prose stored as
@@ -62,7 +66,7 @@ Direction, not commitments — your feedback moves these up or down:
 
 - **For agent factories** — every change names *why* it was made; talk to your agents in the
   project's activity thread; rules the model can check; and a resident steward agent that reads
-  the model nightly and comments, never edits; who is working where, claims before work, and a
+  the model nightly and comments, never edits; who is working where, and a
   morning digest per person.
 - **Guided specification modelling** — domain packs that know what a complete specification
   contains, and an agent that interviews you to fill the gaps before the technical modelling starts.
