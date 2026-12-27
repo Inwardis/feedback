@@ -9,30 +9,22 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
+## [1.0.62] - 2026-12-27
+
+What changed since 1.0.61: an administrator can switch the imports from other tools on or off.
+
+Areas: imports, administration
+
+### Changed
+
+- **Imports from other tools are switchable.** An administrator decides whether the app offers the imports
+  from draw.io, Mermaid, CSV, C4 DSL, JSON, Sparx EA, SQL, OpenAPI and the one-off Jira import: *Admin →
+  Feature Flags → moreImports*, or `INWARDIS_FEATURE_MORE_IMPORTS=true` for the installation. They are off
+  until switched on.
+
 ## [1.0.61] - 2026-12-26
 
-What changed since 1.0.60: an agent factory kit sets up the register that several agents work from, and
-two agents can no longer claim the same item.
-
-Areas: agents, templates
-
-### Added
-
-- **Agent factory kit.** *Create Project → Agent factory kit* (or one call from an agent) sets up the
-  register several agents work from: *Work*, *Test runs*, *Lessons*, *Findings* and *Decisions & rules*,
-  each with a board and its writing rules.
-- **Work items and test runs in the Issues template.** A work item has an owner, a claim, a status and a
-  budget; a test run holds the evidence for it.
-- **Help page *Running an Agent Factory*.** Who does what, how an item is claimed, how a result is
-  recorded, and what factories learn the hard way. Agents read the same page with `learn`.
-
-### Fixed
-
-- **Only one agent gets a claim.** When two agents wrote to the same element at the same moment, each
-  saying which version it had read, both could succeed. Now one succeeds and the other is told that
-  the element has changed.
-- **Looking up a deleted element works again.** An agent that asked for the element behind an old id
-  got an error when the element had been deleted; it is now told that it was deleted.
+Changes to agents and templates.
 
 ## [1.0.60] - 2026-12-23
 
