@@ -208,6 +208,7 @@ production-sane.
 | `INWARDIS_FEATURE_COLLABORATION` | `true` | Real-time collaboration — the *mode* is chosen per project; live sync also needs the `hocuspocus` container (`--profile collaboration`) |
 | `INWARDIS_FEATURE_VERSIONING` | `true` | Git-backed version history |
 | `INWARDIS_FEATURE_MCP` | `true` | MCP endpoint for AI agents (API keys are the real gate) |
+| `INWARDIS_FEATURE_MORE_IMPORTS` | `false` | Offer the imports from other tools (draw.io, Mermaid, CSV, C4 DSL, JSON, Sparx EA, SQL, OpenAPI, one-off Jira) in the app |
 
 Flags can also be toggled at runtime from the Admin Panel. OIDC single sign-on has its own
 configuration — see the in-app manual once installed.
