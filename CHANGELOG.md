@@ -9,27 +9,28 @@ summary of the areas it changed. This file is what the downloads page, the relea
 the in-product *What's New* page show, and it is written for the people who install the
 product, not for its developers.
 
-## [1.0.63] - 2026-12-28
+## [1.0.64] - 2027-01-02
 
-What changed since 1.0.62: a project with everything under it can be saved as one file and imported
-into this or another Inwardis.
+What changed since 1.0.63: the board shows as many columns as you choose.
 
-Areas: export, import, agents
-
-### Added
-
-- **A project with its subprojects as one file.** *Export… → Project with subprojects* saves the project
-  and everything under it, with attachments and comments, as one `.inwardis.zip` file. *Create Project →
-  Start from → An exported project file* imports it as new projects; nothing already there is changed.
-  Access tokens are never in the file, and the result lists what to enter again. The export needs a full
-  license; a trial can import.
-- **The same for agents over MCP**, with `export_project_archive`, `import_project_archive` and `get_job`:
-  start, check progress, then download or read the result.
+Areas: board, explorer badges
 
 ### Changed
 
-- Large exports and imports of project files run in the background on the server. You can close the window
-  and go on working. A finished file is kept for a day.
+- **As many board columns as you want.** *Columns…* on the board, which is also *Explorer Badges…* in a
+  project's menu, no longer stops at four properties per template. A template you tick starts with the
+  first four badges it was showing; add, remove and reorder from there. Each property you choose is a
+  column on the board and a badge on the explorer's rows.
+- **The same for agents over MCP**: `update_project` takes any number of `explorerBadges` per template.
+
+### Security
+
+- Updated two libraries with known vulnerabilities, one in live collaboration and one in the picture
+  renderer.
+
+## [1.0.63] - 2026-12-28
+
+Changes to export, import and agents.
 
 ## [1.0.62] - 2026-12-27
 
